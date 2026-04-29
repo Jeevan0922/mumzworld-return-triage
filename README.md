@@ -8,8 +8,7 @@ This tool automatically classifies free-text customer return requests — writte
 
 ## Demo Video
 
-> 📹 **[Watch the 3-minute walkthrough on Loom](#)**  
-> *(Link will be added before final submission)*
+> 📹 **[Watch the 3-minute walkthrough on Loom](https://www.loom.com/share/af3b2d18a8ec47d697006e441a768253)**
 
 ---
 
